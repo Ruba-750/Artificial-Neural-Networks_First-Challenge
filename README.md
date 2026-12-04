@@ -8,6 +8,7 @@ The classification task involves three possible classes:
 - No pain
 - Low pain
 - High pain
+
 The main objective is to develop a robust deep learning model capable of capturing temporal dependencies while addressing class imbalance and generalization to unseen subjects.
 
 ## Methodology
